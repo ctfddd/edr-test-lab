@@ -1,0 +1,4 @@
+# EDR Security Lab Dummy Upload File
+# NOT a real credential - purely for HTTP upload telemetry analysis
+DUMMY_ALIYUN_ACCESS_KEY_ID=LTAI_DUMMY_TEST_ONLY_000000
+DUMMY_ALIYUN_ACCESS_KEY_SECRET=DUMMY_SECRET_NOT_REAL_000000
